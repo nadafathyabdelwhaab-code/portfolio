@@ -90,6 +90,16 @@
     $("sampleList").appendChild(box);
   });
 
+  (P.plans||[]).forEach(function(pl){
+    var card = el("article","client");
+    var top = el("div","c-top");
+    add(top, el("div","mono",pl.name.charAt(0).toUpperCase()), el("h3",null,pl.name)); card.appendChild(top);
+    var tags = el("div","tags"); tags.appendChild(el("span","tag",pl.tag)); card.appendChild(tags);
+    card.appendChild(el("p",null,pl.desc));
+    var act = el("div","actions"); var b = el("a","btn btn-ghost btn-sm",U.openPlan); b.href=pl.url; b.target="_blank"; b.rel="noopener"; act.appendChild(b); card.appendChild(act);
+    $("planList").appendChild(card);
+  });
+
   [["WhatsApp","+"+P.whatsapp],["Email",P.email]].forEach(function(r){
     var li=el("li"); add(li, el("span",null,r[0]), el("b",null,r[1])); $("cinfo").appendChild(li);
   });

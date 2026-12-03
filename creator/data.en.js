@@ -25,6 +25,8 @@ window.PORTFOLIO = {
     contactLead: "If your brand needs content people understand, message me and we'll start with the product and the audience.",
     ctaTitle: "Send me your brand idea", ctaText: "A short WhatsApp message with the brand name and its field is enough to start.",
     email: "Email", openAccount: "Open account", ongoing: "Ongoing collaboration", rolePrefix: "My role: ",
+    plansEyebrow: "Recent plans", plansTitle: "Accounts I've *just* taken on",
+    plansLead: "Accounts I started working on recently, with no results yet. These are their content plans.", openPlan: "Open the plan",
     badge: "Writing sample · proposed idea", badgeReal: "From my actual work", reelPrefix: "Reel: ", capPrefix: "Caption · ",
     labels: { hook: "Hook", scenes: "Scenes", voice: "Voiceover", screen: "On-screen text", cta: "CTA", caption: "Caption" },
     kpi: { followers: "Followers on the account", posts: "Posts on the account", topReel: "Top reel on the account (views)", views: "Views", likes: "Likes" },
@@ -45,6 +47,17 @@ window.PORTFOLIO = {
     "I started creating content about three years ago. I've worked with brands I started from zero, and with brands I joined while they were already running, carrying on in their own voice.",
     "I begin by understanding the brand's voice and its audience, then build ideas, scripts and captions that fit them. Most brands shown here are ongoing relationships, from about one year up to roughly three. I also handled the content of 3 accounts in Qatar from January 2025 to July 2026."
   ],
+  plans: [
+    { name: "FORTY4", tag: "Umbrella account · 5 brands", url: "https://nadafathyabdelwhaab-code.github.io/forty4/",
+      desc: "The main account that brings 5 brands together in Downtown New Borg El Arab: BLANC, BUNZO, Lafa w Sikh, Wawshi and Fi Sandwich. A plan that tells each brand's story and presents their offers in one place." },
+    { name: "BUNZO Burger", tag: "December plan", url: "https://nadafathyabdelwhaab-code.github.io/content-plan-bunzo-burger/",
+      desc: "A burger restaurant in Borg El Arab. A December plan of reels and posts with a young, playful spirit: from behind-the-scenes prep to user-generated content." },
+    { name: "FI Sandwich", tag: "Content plan", url: "https://nadafathyabdelwhaab-code.github.io/fi-sandwich/",
+      desc: "A sandwich restaurant in Downtown New Borg El Arab. A plan of reels and posts for the brand." },
+    { name: "BLANC Cafe", tag: "Content plan", url: "https://nadafathyabdelwhaab-code.github.io/blanc-cafe/",
+      desc: "A café with pizza and games in Downtown Borg El Arab. A plan of reels and posts in a black-and-white identity." }
+  ],
+
   strengths: [
     "Worked with brands in Egypt, Saudi Arabia, Kuwait and Qatar",
     "Full scripts ready to shoot: hook, scenes, voiceover, on-screen text and CTA",
