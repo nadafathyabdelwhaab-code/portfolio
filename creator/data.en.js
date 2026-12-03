@@ -12,7 +12,7 @@ window.PORTFOLIO = {
 
   ui: {
     skip: "Skip to content", navAria: "Sections",
-    navAbout: "About", navServices: "Services", navWork: "Work", navSamples: "Writing samples", navContact: "Contact",
+    navAbout: "About", navProcess: "How I work", navPlans: "Recent plans", navServices: "Services", navWork: "Work", navSamples: "Writing samples", navContact: "Contact",
     wa: "WhatsApp", heroCta1: "Message me on WhatsApp", heroCta2: "See my work", heroCardTitle: "What I do",
     aboutEyebrow: "About", aboutTitle: "Understand the *voice* first, then write.",
     servicesEyebrow: "Services", servicesTitle: "What I can *work on*",

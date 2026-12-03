@@ -42,7 +42,15 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);bac
 .btn-pink{background:var(--pink);color:#fff}
 .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-sm{padding:7px 16px;font-size:13px}
-@media (max-width:860px){.nav nav{display:none}}
+section{scroll-margin-top:120px}
+.nav nav{overflow-x:auto;scrollbar-width:none;gap:18px}
+.nav nav::-webkit-scrollbar{display:none}
+.nav nav a{white-space:nowrap;padding:6px 2px;border-bottom:2px solid transparent}
+.nav nav a.on{color:var(--pink);border-bottom-color:var(--pink)}
+@media (max-width:1060px){
+  .nav .wrap{flex-wrap:wrap;height:auto;padding-block:8px 0;row-gap:2px}
+  .nav nav{order:3;width:100%;padding-bottom:6px;margin-inline:-4px;padding-inline:4px}
+}
 
 .hero{padding-block:70px 78px}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}

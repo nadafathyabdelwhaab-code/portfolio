@@ -14,6 +14,17 @@
   document.querySelector("nav").setAttribute("aria-label", U.navAria);
   var sw = $("langSw"); sw.textContent = U.langLabel; sw.href = U.langHref;
 
+  // highlight the section being viewed
+  var links = Array.prototype.slice.call(document.querySelectorAll("nav a[href^='#']")), last = null;
+  function spy(){
+    var y = window.scrollY + 140, cur = null;
+    links.forEach(function(l){ var s=document.querySelector(l.getAttribute("href")); if(s && s.offsetTop <= y) cur = l; });
+    if(cur === last) return; last = cur;
+    links.forEach(function(l){ l.classList.toggle("on", l===cur); });
+    if(cur){ try{ cur.scrollIntoView({inline:"center", block:"nearest"}); }catch(e){} }
+  }
+  window.addEventListener("scroll", spy, {passive:true}); window.addEventListener("load", spy);
+
   // name (first word plain, rest highlighted)
   var first = P.name.split(" ")[0], rest = P.name.split(" ").slice(1).join(" ");
   var nm = $("navName"); nm.textContent=""; add(nm, document.createTextNode(first+" "), el("span",null,rest));

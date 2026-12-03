@@ -17,7 +17,7 @@ window.PORTFOLIO = {
   /* نصوص الواجهة (عناوين وأزرار). *نص* = كلمة بلون وردي. */
   ui: {
     skip: "تخطي إلى المحتوى", navAria: "الأقسام",
-    navAbout: "نبذة", navServices: "الخدمات", navWork: "الأعمال", navSamples: "عينات الكتابة", navContact: "تواصل",
+    navAbout: "نبذة", navProcess: "طريقة الشغل", navPlans: "خطط حديثة", navServices: "الخدمات", navWork: "الأعمال", navSamples: "عينات الكتابة", navContact: "تواصل",
     wa: "WhatsApp", heroCta1: "كلميني على WhatsApp", heroCta2: "شوفي شغلي", heroCardTitle: "اللي بقدمه",
     aboutEyebrow: "نبذة", aboutTitle: "أفهم *الصوت* الأول، وبعدها أكتب.",
     servicesEyebrow: "الخدمات", servicesTitle: "اللي أقدر *أشتغل* عليه",
