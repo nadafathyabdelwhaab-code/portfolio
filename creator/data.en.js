@@ -18,14 +18,14 @@ window.PORTFOLIO = {
     servicesEyebrow: "Services", servicesTitle: "What I can *work on*",
     processEyebrow: "How I work", processTitle: "From the idea to the *final script*",
     workEyebrow: "Work", workTitle: "Brands I've *worked* with",
-    workLead: "I've worked with 20 brands; these are the 11 closest accounts. Numbers are the account's own, unless marked as my work.",
+    workLead: "I've worked with 20 brands; these are the 14 closest accounts. Numbers are the account's own, unless marked as my work.",
     samplesEyebrow: "Writing samples", samplesTitle: "Ideas, *scripts* and captions",
-    samplesLead: "Original writing samples that show my style. They are proposed ideas, not posts that were published on the brands' accounts. The brands' audiences read Arabic, so the real versions are written in Arabic; these are translated.",
+    samplesLead: "Original writing samples that show my style. They are proposed ideas, not posts that were published on the brands' accounts. Captions marked “From my actual work” come from real work. The brands' audiences read Arabic, so the real versions are written in Arabic; these are translated.",
     contactEyebrow: "Contact", contactTitle: "Shall we *work together*?",
     contactLead: "If your brand needs content people understand, message me and we'll start with the product and the audience.",
     ctaTitle: "Send me your brand idea", ctaText: "A short WhatsApp message with the brand name and its field is enough to start.",
     email: "Email", openAccount: "Open account", ongoing: "Ongoing collaboration", rolePrefix: "My role: ",
-    badge: "Writing sample · proposed idea", reelPrefix: "Reel: ", capPrefix: "Caption · ",
+    badge: "Writing sample · proposed idea", badgeReal: "From my actual work", reelPrefix: "Reel: ", capPrefix: "Caption · ",
     labels: { hook: "Hook", scenes: "Scenes", voice: "Voiceover", screen: "On-screen text", cta: "CTA", caption: "Caption" },
     kpi: { followers: "Followers on the account", posts: "Posts on the account", topReel: "Top reel on the account (views)", views: "Views", likes: "Likes" },
     asOfText: "Follower and post counts are the brands' own account figures as of ",
@@ -38,14 +38,15 @@ window.PORTFOLIO = {
     { value: "3+", label: "years creating content" },
     { value: "20", label: "brands I've worked with" },
     { value: "9.3M", label: "views on the top reel I posted (Florence Cafe)" },
-    { value: "320K+", label: "combined followers across the 11 accounts shown here" }
+    { value: "380K+", label: "combined followers across the 14 accounts shown here" }
   ],
 
   about: [
     "I started creating content about three years ago. I've worked with brands I started from zero, and with brands I joined while they were already running, carrying on in their own voice.",
-    "I begin by understanding the brand's voice and its audience, then build ideas, scripts and captions that fit them. The brands shown here are ongoing relationships, from about one year up to roughly three."
+    "I begin by understanding the brand's voice and its audience, then build ideas, scripts and captions that fit them. Most brands shown here are ongoing relationships, from about one year up to roughly three. I also handled the content of 3 accounts in Qatar from January 2025 to July 2026."
   ],
   strengths: [
+    "Worked with brands in Egypt, Saudi Arabia, Kuwait and Qatar",
     "Full scripts ready to shoot: hook, scenes, voiceover, on-screen text and CTA",
     "Experience in food, restaurants, cafés, beauty and education",
     "Started brands from zero, and joined brands already running",
@@ -155,6 +156,30 @@ window.PORTFOLIO = {
       field: "Italian restaurant · Kuwait", start: "Started from zero", ongoing: true, role: "",
       metrics: { followers: "33.3K", posts: "1,554", topReel: "89.4K" },
       result: "Working together for a year until today, with good results.", showSamples: false
+    }
+    ,{
+      id: "bella-paris", name: "Bella Paris MC", handle: "@bellaparismc",
+      url: "https://www.instagram.com/bellaparismc/",
+      field: "Aesthetic & dermatology center · Qatar", start: "", period: "Jan 2025 – Jul 2026", ongoing: false,
+      role: "I handled the account's content",
+      metrics: { followers: "15.4K", posts: "566", topReel: "286K" },
+      result: "", showSamples: false
+    }
+    ,{
+      id: "nawras", name: "AlNawras MC", handle: "@nawrasmedical",
+      url: "https://www.instagram.com/nawrasmedical/",
+      field: "Medical aesthetic center · Qatar", start: "", period: "Jan 2025 – Jul 2026", ongoing: false,
+      role: "I handled the account's content",
+      metrics: { followers: "38.4K", posts: "723", topReel: "445K" },
+      result: "", showSamples: false
+    }
+    ,{
+      id: "dr-zahi", name: "Dr. Zahi Hamshou", handle: "@dr_zahi_qr",
+      url: "https://www.instagram.com/dr_zahi_qr/",
+      field: "Plastic & reconstructive surgeon · Qatar", start: "", period: "Jan 2025 – Jul 2026", ongoing: false,
+      role: "I handled the account's content",
+      metrics: { followers: "9,679", posts: "256", topReel: "158K" },
+      result: "", showSamples: false
     }
   ],
 
@@ -292,6 +317,14 @@ window.PORTFOLIO = {
       captions: [
         { kind: "Educational", text: "The difference between a good dish and a great one shows in the small details. Ask the team which dish suits your mood. (Adjust to the menu)" },
         { kind: "Promotional", text: "Our outdoor space is ready for your evening. [Add offer and address]" }
+      ]
+    }
+    ,{
+      client: "dr-zahi", real: true,
+      reels: [],
+      captions: [
+        { kind: "Double chin", text: "A difference you can see… and definition that changes your features.\n\nHelps remove stubborn fat under the chin and brings out the jawline more clearly and in proportion.\n\nBecause jawline definition doesn't just change the shape… it gives the face a more elegant, confident presence.\n\n📞 Book your consultation now and see the difference yourself." },
+        { kind: "Cheek dimples", text: "A smile with a story… and a dimple that completes its charm.\n\nAdd a soft, distinctive touch to your smile with cheek dimple design, to highlight your laugh and give your features a more attractive, natural character.\n\n📍 Dr. Zahi Hamshou | Plastic & reconstructive surgery specialist\n📞 Let your smile carry a detail that sets you apart… book your consultation today." }
       ]
     }
   ]

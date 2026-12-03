@@ -57,6 +57,7 @@
     var tags = el("div","tags");
     if(c.field) tags.appendChild(el("span","tag",c.field));
     if(c.start) tags.appendChild(el("span","tag",c.start));
+    if(c.period) tags.appendChild(el("span","tag",c.period));
     if(c.ongoing) tags.appendChild(el("span","tag",U.ongoing));
     if(tags.children.length) card.appendChild(tags);
     if(c.role) card.appendChild(el("p",null,U.rolePrefix+c.role));
@@ -74,15 +75,15 @@
   P.samples.forEach(function(s){
     var c = P.clients.filter(function(x){return x.id===s.client})[0]; if(!c) return;
     var box = el("div","sample");
-    var head = el("div","s-head"); add(head, el("h3",null,c.name), el("span","badge",U.badge)); box.appendChild(head);
+    var head = el("div","s-head"); add(head, el("h3",null,c.name), el("span","badge",s.real?U.badgeReal:U.badge)); box.appendChild(head);
     var reels = el("div","reels");
-    s.reels.forEach(function(r){
+    (s.reels||[]).forEach(function(r){
       var d = el("div","reel"); d.appendChild(el("h4",null,U.reelPrefix+r.title));
       var dl = el("dl"), L=U.labels;
       [[L.hook,r.hook],[L.scenes,r.scenes],[L.voice,r.voice],[L.screen,r.screen],[L.cta,r.cta],[L.caption,r.caption]].forEach(function(p){ add(dl, el("dt",null,p[0]), el("dd",null,p[1])) });
       d.appendChild(dl); reels.appendChild(d);
     });
-    box.appendChild(reels);
+    if(reels.children.length) box.appendChild(reels);
     var caps = el("div","caps");
     s.captions.forEach(function(x){var d=el("div","cap"); add(d, el("b",null,U.capPrefix+x.kind), el("p",null,x.text)); caps.appendChild(d)});
     box.appendChild(caps);
